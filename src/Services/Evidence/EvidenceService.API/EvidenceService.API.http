@@ -1,0 +1,72 @@
+@EvidenceService.API_HostAddress = http://localhost:5214
+@evidenceId = 00000000-0000-0000-0000-000000000001
+@knowledgeId = 00000000-0000-0000-0000-000000000001
+@token = REEMPLAZAR_CON_JWT
+@ticketCode = REEMPLAZAR_CON_CODIGO_TICKET
+
+### Crear evidencia
+POST {{EvidenceService.API_HostAddress}}/api/evidence
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=evidence-boundary
+
+--evidence-boundary
+Content-Disposition: form-data; name="KnowledgeId"
+
+{{knowledgeId}}
+--evidence-boundary
+Content-Disposition: form-data; name="AssociationType"
+
+ERROR
+--evidence-boundary
+Content-Disposition: form-data; name="File"; filename="captura.png"
+Content-Type: image/png
+
+< ./captura.png
+--evidence-boundary--
+
+### Consultar evidencia
+GET {{EvidenceService.API_HostAddress}}/api/evidence/{{evidenceId}}
+Authorization: Bearer {{token}}
+Accept: application/json
+
+### Visualizar imagen (Content-Disposition: inline)
+GET {{EvidenceService.API_HostAddress}}/api/evidence/{{evidenceId}}/preview
+Authorization: Bearer {{token}}
+
+### Descargar imagen (Content-Disposition: attachment)
+GET {{EvidenceService.API_HostAddress}}/api/evidence/{{evidenceId}}/image
+Authorization: Bearer {{token}}
+
+### Actualizar evidencia
+PUT {{EvidenceService.API_HostAddress}}/api/evidence/{{evidenceId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "fileName": "captura-actualizada.png",
+  "associationType": "CAUSE"
+}
+
+### Subir reporte inicial al conocimiento creado con el ticket (SOLICITUD)
+POST {{EvidenceService.API_HostAddress}}/api/evidence
+Authorization: Bearer {{token}}
+Content-Type: multipart/form-data; boundary=initial-boundary
+
+--initial-boundary
+Content-Disposition: form-data; name="KnowledgeId"
+
+{{knowledgeId}}
+--initial-boundary
+Content-Disposition: form-data; name="AssociationType"
+
+ERROR
+--initial-boundary
+Content-Disposition: form-data; name="File"; filename="error.png"
+Content-Type: image/png
+
+< ./error.png
+--initial-boundary--
+
+### Listar todas las evidencias de un ticket
+GET {{EvidenceService.API_HostAddress}}/api/evidence?codeTicket={{ticketCode}}
+Authorization: Bearer {{token}}

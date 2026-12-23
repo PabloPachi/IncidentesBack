@@ -1,0 +1,75 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+
+# Visual Studio, VS Code and JetBrains Rider
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+.idea/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.rsuser
+*.sln.docstates
+
+# NuGet and package manager output
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# Test results, coverage and diagnostics
+TestResults/
+test-results/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+*.testlog
+*.log
+*.dmp
+
+# Generated and temporary files
+*.cache
+*.tmp
+*.temp
+*.bak
+*.swp
+*.pid
+*.pidb
+*.seed
+*.orig
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+secrets.json
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Local database runtime files
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+
+
+# artifacts codex
+*artifacts
+
+/tmp

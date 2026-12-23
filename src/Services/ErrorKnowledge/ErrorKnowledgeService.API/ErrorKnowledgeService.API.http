@@ -1,0 +1,30 @@
+@ErrorService.API_HostAddress = http://localhost:5278
+@knowledgeId = 00000000-0000-0000-0000-000000000001
+
+### Crear conocimiento
+POST {{ErrorService.API_HostAddress}}/api/knowledge
+Content-Type: application/json
+
+{
+  "codeTicket": "INC-0001",
+  "rootCause": "Configuración inválida del servicio.",
+  "technicalError": "Invalid configuration",
+  "resolutionApplied": "Se corrigió la configuración."
+}
+
+### Consultar conocimiento
+GET {{ErrorService.API_HostAddress}}/api/knowledge/{{knowledgeId}}
+Accept: application/json
+
+### Actualizar conocimiento
+PUT {{ErrorService.API_HostAddress}}/api/knowledge/{{knowledgeId}}
+Content-Type: application/json
+
+{
+  "rootCause": "La configuración tenía un valor incorrecto.",
+  "technicalError": "Invalid configuration",
+  "resolutionApplied": "Se actualizó el valor."
+}
+
+### Eliminar conocimiento
+DELETE {{ErrorService.API_HostAddress}}/api/knowledge/{{knowledgeId}}

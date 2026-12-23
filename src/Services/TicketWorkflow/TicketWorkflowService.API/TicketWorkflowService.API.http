@@ -1,0 +1,33 @@
+@TicketWorkflowService.API_HostAddress = http://localhost:5272
+@codeTicket = INC-0001
+@userId = 00000000-0000-0000-0000-000000000001
+
+### Crear ticket
+POST {{TicketWorkflowService.API_HostAddress}}/api/tickets
+Content-Type: application/json
+
+{
+  "codeTicket": "{{codeTicket}}",
+  "title": "Error al registrar producción",
+  "technicalError": "El formulario devuelve un error al guardar.",
+  "createdById": "{{userId}}"
+}
+
+### Consultar ticket
+GET {{TicketWorkflowService.API_HostAddress}}/api/tickets/{{codeTicket}}
+Accept: application/json
+
+### Iniciar atención
+PUT {{TicketWorkflowService.API_HostAddress}}/api/tickets/{{codeTicket}}/start-progress
+
+### Resolver ticket
+PUT {{TicketWorkflowService.API_HostAddress}}/api/tickets/{{codeTicket}}/resolve
+Content-Type: application/json
+
+{
+  "errorCode": "DB-001",
+  "technicalError": "La conexión a la base de datos expiró.",
+  "rootCause": "El tiempo de espera estaba por debajo de la carga esperada.",
+  "appliedSolution": "Se ajustó el timeout y se optimizó la consulta.",
+  "resolvedById": "{{userId}}"
+}

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.12" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TicketWorkflowService.Application\TicketWorkflowService.Application.csproj" />
+    <ProjectReference Include="..\TicketWorkflowService.Infrastructure\TicketWorkflowService.Infrastructure.csproj" />
+  </ItemGroup>
+
+<ItemGroup><Compile Include="../../../BuildingBlocks/Api/ClaimsCurrentUser.cs" Link="Security/ClaimsCurrentUser.cs" /></ItemGroup>
+</Project>
