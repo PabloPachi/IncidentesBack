@@ -1,0 +1,36 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/Contracts/Contracts.csproj" />
+    <Project Path="src/BuildingBlocks/Persistence/Persistence.csproj" />
+    <Project Path="src/BuildingBlocks/SharedKernel/SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/" />
+  <Folder Name="/src/Services/ErrorKnowledge/">
+    <Project Path="src/Services/ErrorKnowledge/ErrorKnowledgeService.API/ErrorKnowledgeService.API.csproj" />
+    <Project Path="src/Services/ErrorKnowledge/ErrorKnowledgeService.Application/ErrorKnowledgeService.Application.csproj" />
+    <Project Path="src/Services/ErrorKnowledge/ErrorKnowledgeService.Domain/ErrorKnowledgeService.Domain.csproj" />
+    <Project Path="src/Services/ErrorKnowledge/ErrorKnowledgeService.Infrastructure/ErrorKnowledgeService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Evidence/">
+    <Project Path="src/Services/Evidence/EvidenceService.API/EvidenceService.API.csproj" />
+    <Project Path="src/Services/Evidence/EvidenceService.Application/EvidenceService.Application.csproj" />
+    <Project Path="src/Services/Evidence/EvidenceService.Domain/EvidenceService.Domain.csproj" />
+    <Project Path="src/Services/Evidence/EvidenceService.Infrastructure/EvidenceService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Identity/">
+    <Project Path="src/Services/Identity/IdentityService.API/IdentityService.API.csproj" />
+    <Project Path="src/Services/Identity/IdentityService.Application/IdentityService.Application.csproj" />
+    <Project Path="src/Services/Identity/IdentityService.Domain/IdentityService.Domain.csproj" />
+    <Project Path="src/Services/Identity/IdentityService.Infrastructure/IdentityService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/TicketWorkflow/">
+    <Project Path="src/Services/TicketWorkflow/TicketWorkflowService.API/TicketWorkflowService.API.csproj" />
+    <Project Path="src/Services/TicketWorkflow/TicketWorkflowService.Application/TicketWorkflowService.Application.csproj" />
+    <Project Path="src/Services/TicketWorkflow/TicketWorkflowService.Domain/TicketWorkflowService.Domain.csproj" />
+    <Project Path="src/Services/TicketWorkflow/TicketWorkflowService.Infrastructure/TicketWorkflowService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NormalizedSchema.Checks/NormalizedSchema.Checks.csproj" />
+  </Folder>
+</Solution>

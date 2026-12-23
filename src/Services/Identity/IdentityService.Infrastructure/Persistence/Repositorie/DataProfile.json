@@ -1,0 +1,47 @@
+[
+  {
+    "menu_id": 3109,
+    "menu": "PERSONA NATURAL",
+    "descripcion": null,
+    "dependencia": 3107,
+    "rol_id": 367,
+    "rol": "SOLICITANTE",
+    "user_id":2
+  },
+  {
+    "menu_id": 3111,
+    "menu": "PLATAFORMA",
+    "descripcion": null,
+    "dependencia": 3110,
+    "rol_id": 367,
+    "rol": "MODERADOR",
+    "user_id":4
+  },
+  {
+    "menu_id": 3109,
+    "menu": "PERSONA NATURAL",
+    "descripcion": null,
+    "dependencia": 3107,
+    "rol_id": 368,
+    "rol": "DEVELOPER",
+    "user_id":1
+  },
+  {
+    "menu_id": 3112,
+    "menu": "CONTACT",
+    "descripcion": null,
+    "dependencia": 3110,
+    "rol_id": 368,
+    "rol": "DEVELOPER",
+    "user_id":3
+  },
+  {
+    "menu_id": 3109,
+    "menu": "PERSONA NATURAL",
+    "descripcion": null,
+    "dependencia": 3107,
+    "rol_id": 367,
+    "rol": "SOLICITANTE",
+    "user_id":5
+  }
+]

@@ -1,0 +1,78 @@
+[
+    {
+        "desarrollador": [
+            {
+                "menu_id": 3109,
+                "menu": "TODOS LOS INCIDENTES",
+                "descripcion": null,
+                "dependencia": 3107,
+                "rol_id": 367,
+                "rol": "DEVELOPER"
+            },
+            {
+                "menu_id": 3111,
+                "menu": "ASIGNACIONES",
+                "descripcion": null,
+                "dependencia": 3110,
+                "rol_id": 367,
+                "rol": "DEVELOPER"
+            },
+            {
+                "menu_id": 3115,
+                "menu": "CAUSAS Y SOLUCIONES",
+                "descripcion": null,
+                "dependencia": 3110,
+                "rol_id": 367,
+                "rol": "DEVELOPER"
+            }
+        ]
+    },
+    {
+        "solicitante": [
+            {
+                "menu_id": 3117,
+                "menu": "MIS INCIDENTES",
+                "descripcion": null,
+                "dependencia": 3107,
+                "rol_id": 368,
+                "rol": "SOLICITANTE"
+            }
+        ]
+    },
+    {
+        "admin": [
+            {
+                "menu_id": 3109,
+                "menu": "TODOS LOS INCIDENTES",
+                "descripcion": null,
+                "dependencia": 3107,
+                "rol_id": 369,
+                "rol": "ADMIN"
+            },
+            {
+                "menu_id": 3111,
+                "menu": "ASIGNACIONES",
+                "descripcion": null,
+                "dependencia": 3110,
+                "rol_id": 369,
+                "rol": "ADMIN"
+            },
+            {
+                "menu_id": 3113,
+                "menu": "REVISIONES",
+                "descripcion": null,
+                "dependencia": 3110,
+                "rol_id": 369,
+                "rol": "ADMIN"
+            },
+            {
+                "menu_id": 3115,
+                "menu": "CAUSAS Y SOLUCIONES",
+                "descripcion": null,
+                "dependencia": 3110,
+                "rol_id": 369,
+                "rol": "ADMIN"
+            }
+        ]
+    }
+]
